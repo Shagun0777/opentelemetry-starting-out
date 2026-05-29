@@ -1,0 +1,1 @@
+require('./create-tracing')('frontend-service');
